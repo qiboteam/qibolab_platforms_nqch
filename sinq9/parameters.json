@@ -1,0 +1,895 @@
+{
+    "settings": {
+        "nshots": 1024,
+        "relaxation_time": 200000
+    },
+    "configs": {
+        "q2/drive": {
+            "kind": "iq",
+            "frequency": 4610739175.0,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q2/probe": {
+            "kind": "iq",
+            "frequency": 5103901257.472686,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q2/acquisition": {
+            "kind": "acquisition",
+            "delay": 324.0,
+            "smearing": 0.0,
+            "threshold": -0.006929392424831639,
+            "iq_angle": -0.45364906803519095,
+            "kernel": null,
+            "attenuation": 30.0
+        },
+        "qrc2/out0_in0": {
+            "kind": "oscillator",
+            "frequency": 5400000000.0,
+            "power": -23.5
+        },
+        "qrc5/out0_in0": {
+            "kind": "oscillator",
+            "frequency": 5400000000.0,
+            "power": -23.5
+        },
+        "qrc5/out5": {
+            "kind": "oscillator",
+            "frequency": 4700000000.0,
+            "power": 0.0
+        },
+        "q2/flux": {
+            "kind": "dc",
+            "offset": 0.0,
+            "filters": []
+        },
+        "q4/flux": {
+            "kind": "dc",
+            "offset": 0.06,
+            "filters": []
+        },
+        "q6/flux": {
+            "kind": "dc",
+            "offset": 0.0,
+            "filters": []
+        },
+        "q10/flux": {
+            "kind": "dc",
+            "offset": 0.0,
+            "filters": []
+        },
+        "coupler_tc10_11/flux": {
+            "kind": "dc",
+            "offset": 0.15,
+            "filters": []
+        },
+        "coupler_tc10_15/flux": {
+            "kind": "dc",
+            "offset": -0.1,
+            "filters": []
+        },
+        "coupler_tc1_2/flux": {
+            "kind": "dc",
+            "offset": -0.295,
+            "filters": []
+        },
+        "coupler_tc1_4/flux": {
+            "kind": "dc",
+            "offset": -0.08,
+            "filters": []
+        },
+        "coupler_tc2_5/flux": {
+            "kind": "dc",
+            "offset": -0.07,
+            "filters": []
+        },
+        "coupler_tc3_4/flux": {
+            "kind": "dc",
+            "offset": -0.14,
+            "filters": []
+        },
+        "coupler_tc3_8/flux": {
+            "kind": "dc",
+            "offset": -0.1,
+            "filters": []
+        },
+        "coupler_tc4_5/flux": {
+            "kind": "dc",
+            "offset": -0.13,
+            "filters": []
+        },
+        "coupler_tc4_9/flux": {
+            "kind": "dc",
+            "offset": -0.085,
+            "filters": []
+        },
+        "coupler_tc5_10/flux": {
+            "kind": "dc",
+            "offset": 0.1,
+            "filters": []
+        },
+        "coupler_tc5_6/flux": {
+            "kind": "dc",
+            "offset": -0.15,
+            "filters": []
+        },
+        "coupler_tc6_11/flux": {
+            "kind": "dc",
+            "offset": -0.15,
+            "filters": []
+        },
+        "coupler_tc6_7/flux": {
+            "kind": "dc",
+            "offset": 0.36,
+            "filters": []
+        },
+        "coupler_tc7_12/flux": {
+            "kind": "dc",
+            "offset": -0.1,
+            "filters": []
+        },
+        "coupler_tc8_9/flux": {
+            "kind": "dc",
+            "offset": -0.12,
+            "filters": []
+        },
+        "coupler_tc9_10/flux": {
+            "kind": "dc",
+            "offset": -0.1,
+            "filters": []
+        },
+        "coupler_tc9_14/flux": {
+            "kind": "dc",
+            "offset": 0.09897959183,
+            "filters": []
+        },
+        "q1/drive": {
+            "kind": "iq",
+            "frequency": 4314532521.0,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q1/probe": {
+            "kind": "iq",
+            "frequency": 4968299319.727892,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q1/acquisition": {
+            "kind": "acquisition",
+            "delay": 324.0,
+            "smearing": 0.0,
+            "threshold": -0.007750428144732894,
+            "iq_angle": 0.3023115956842875,
+            "kernel": null,
+            "attenuation": 30.0
+        },
+        "q3/drive": {
+            "kind": "iq",
+            "frequency": 4330249775.0,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q3/probe": {
+            "kind": "iq",
+            "frequency": 4970705009.276438,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q3/acquisition": {
+            "kind": "acquisition",
+            "delay": 324.0,
+            "smearing": 0.0,
+            "threshold": -0.0034407244531438072,
+            "iq_angle": -0.23380887223949,
+            "kernel": null,
+            "attenuation": 30.0
+        },
+        "q4/drive": {
+            "kind": "iq",
+            "frequency": 4578315948.0,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q4/probe": {
+            "kind": "iq",
+            "frequency": 5100117501.546073,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q4/acquisition": {
+            "kind": "acquisition",
+            "delay": 324.0,
+            "smearing": 0.0,
+            "threshold": -0.0037186989538484333,
+            "iq_angle": -1.2953263228474803,
+            "kernel": null,
+            "attenuation": 30.0
+        },
+        "q5/drive": {
+            "kind": "iq",
+            "frequency": 4335035868.0,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q5/probe": {
+            "kind": "iq",
+            "frequency": 5265675118.532261,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q5/acquisition": {
+            "kind": "acquisition",
+            "delay": 324.0,
+            "smearing": 0.0,
+            "threshold": 0.0037436073906361787,
+            "iq_angle": 1.6769174940175777,
+            "kernel": null,
+            "attenuation": 30.0
+        },
+        "q6/drive": {
+            "kind": "iq",
+            "frequency": 4637857374.0,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q6/probe": {
+            "kind": "iq",
+            "frequency": 5409725829.725829,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q6/acquisition": {
+            "kind": "acquisition",
+            "delay": 324.0,
+            "smearing": 0.0,
+            "threshold": -0.00808158833155809,
+            "iq_angle": 1.4522603581057096,
+            "kernel": null,
+            "attenuation": 30.0
+        },
+        "q7/drive": {
+            "kind": "iq",
+            "frequency": 4382766569.0,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q7/probe": {
+            "kind": "iq",
+            "frequency": 5544568130.282416,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q7/acquisition": {
+            "kind": "acquisition",
+            "delay": 324.0,
+            "smearing": 0.0,
+            "threshold": -0.012160000512975201,
+            "iq_angle": 0.741375029201721,
+            "kernel": null,
+            "attenuation": 30.0
+        },
+        "q9/drive": {
+            "kind": "iq",
+            "frequency": 4295517868.0,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q9/probe": {
+            "kind": "iq",
+            "frequency": 5258703360.131932,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q9/acquisition": {
+            "kind": "acquisition",
+            "delay": 324.0,
+            "smearing": 0.0,
+            "threshold": 0.0033584777077274603,
+            "iq_angle": 0.02943575212914514,
+            "kernel": null,
+            "attenuation": 30.0
+        },
+        "q10/drive": {
+            "kind": "iq",
+            "frequency": 4587542001.0,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q10/probe": {
+            "kind": "iq",
+            "frequency": 5414370232.941662,
+            "scale_q": 1.0,
+            "phase_q": 0.0
+        },
+        "q10/acquisition": {
+            "kind": "acquisition",
+            "delay": 324.0,
+            "smearing": 0.0,
+            "threshold": -0.004038297280423228,
+            "iq_angle": 2.1214944433345457,
+            "kernel": null,
+            "attenuation": 30.0
+        },
+        "qrc5/out1": {
+            "kind": "oscillator",
+            "frequency": 4400000000.0,
+            "power": 0.0
+        },
+        "qrc5/out2": {
+            "kind": "oscillator",
+            "frequency": 4400000000.0,
+            "power": 0.0
+        },
+        "qrc5/out3": {
+            "kind": "oscillator",
+            "frequency": 4700000000.0,
+            "power": 0.0
+        },
+        "qrc5/out4": {
+            "kind": "oscillator",
+            "frequency": 4400000000.0,
+            "power": 0.0
+        },
+        "qrc2/out1": {
+            "kind": "oscillator",
+            "frequency": 4700000000.0,
+            "power": 0.0
+        },
+        "qrc2/out3": {
+            "kind": "oscillator",
+            "frequency": 4700000000.0,
+            "power": 0.0
+        },
+        "qrc2/out4": {
+            "kind": "oscillator",
+            "frequency": 4400000000.0,
+            "power": 0.0
+        },
+        "qrc2/out5": {
+            "kind": "oscillator",
+            "frequency": 4400000000.0,
+            "power": 0.0
+        }
+    },
+    "native_gates": {
+        "single_qubit": {
+            "q2": {
+                "RX": [
+                    [
+                        "q2/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 50.0,
+                            "amplitude": 0.9243611188400304,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": 0.3605105105105131
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX90": [
+                    [
+                        "q2/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 25.0,
+                            "amplitude": 0.9262491702569036,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": 0.3006389097955028
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX12": null,
+                "MZ": [
+                    [
+                        "q2/acquisition",
+                        {
+                            "kind": "readout",
+                            "acquisition": {
+                                "kind": "acquisition",
+                                "duration": 1000.0
+                            },
+                            "probe": {
+                                "kind": "pulse",
+                                "duration": 1000.0,
+                                "amplitude": 0.3,
+                                "envelope": {
+                                    "kind": "rectangular"
+                                },
+                                "relative_phase": 0.0,
+                                "chirp": null
+                            },
+                            "time_of_flight": 0.0
+                        }
+                    ]
+                ],
+                "CP": null
+            },
+            "q1": {
+                "RX": [
+                    [
+                        "q1/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 40.0,
+                            "amplitude": 0.8696264437841538,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -1.2440440440440432
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX90": [
+                    [
+                        "q1/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 20.0,
+                            "amplitude": 0.8703823626426692,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -1.1886098907391502
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX12": null,
+                "MZ": [
+                    [
+                        "q1/acquisition",
+                        {
+                            "kind": "readout",
+                            "acquisition": {
+                                "kind": "acquisition",
+                                "duration": 1000.0
+                            },
+                            "probe": {
+                                "kind": "pulse",
+                                "duration": 1000.0,
+                                "amplitude": 0.5,
+                                "envelope": {
+                                    "kind": "rectangular"
+                                },
+                                "relative_phase": 0.0,
+                                "chirp": null
+                            },
+                            "time_of_flight": 0.0
+                        }
+                    ]
+                ],
+                "CP": null
+            },
+            "q3": {
+                "RX": [
+                    [
+                        "q3/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 40.0,
+                            "amplitude": 0.2723115235366217,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -0.9956956956956946
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX90": [
+                    [
+                        "q3/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 20.0,
+                            "amplitude": 0.2722244612612869,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -0.8690771094922828
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX12": null,
+                "MZ": [
+                    [
+                        "q3/acquisition",
+                        {
+                            "kind": "readout",
+                            "acquisition": {
+                                "kind": "acquisition",
+                                "duration": 2000.0
+                            },
+                            "probe": {
+                                "kind": "pulse",
+                                "duration": 2000.0,
+                                "amplitude": 0.5,
+                                "envelope": {
+                                    "kind": "rectangular"
+                                },
+                                "relative_phase": 0.0,
+                                "chirp": null
+                            },
+                            "time_of_flight": 0.0
+                        }
+                    ]
+                ],
+                "CP": null
+            },
+            "q4": {
+                "RX": [
+                    [
+                        "q4/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 90.0,
+                            "amplitude": 0.909462766977165,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -1.5327327327327303
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX90": [
+                    [
+                        "q4/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 45.0,
+                            "amplitude": 0.9085138073774219,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -1.4435195718871643
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX12": null,
+                "MZ": [
+                    [
+                        "q4/acquisition",
+                        {
+                            "kind": "readout",
+                            "acquisition": {
+                                "kind": "acquisition",
+                                "duration": 1000.0
+                            },
+                            "probe": {
+                                "kind": "pulse",
+                                "duration": 1000.0,
+                                "amplitude": 0.5,
+                                "envelope": {
+                                    "kind": "rectangular"
+                                },
+                                "relative_phase": 0.0,
+                                "chirp": null
+                            },
+                            "time_of_flight": 0.0
+                        }
+                    ]
+                ],
+                "CP": null
+            },
+            "q5": {
+                "RX": [
+                    [
+                        "q5/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 80.0,
+                            "amplitude": 0.9202487059813533,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -1.1373373373373346
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX90": [
+                    [
+                        "q5/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 40.0,
+                            "amplitude": 0.9206608238878567,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -0.9131063217788898
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX12": null,
+                "MZ": [
+                    [
+                        "q5/acquisition",
+                        {
+                            "kind": "readout",
+                            "acquisition": {
+                                "kind": "acquisition",
+                                "duration": 1000.0
+                            },
+                            "probe": {
+                                "kind": "pulse",
+                                "duration": 1000.0,
+                                "amplitude": 0.5,
+                                "envelope": {
+                                    "kind": "rectangular"
+                                },
+                                "relative_phase": 0.0,
+                                "chirp": null
+                            },
+                            "time_of_flight": 0.0
+                        }
+                    ]
+                ],
+                "CP": null
+            },
+            "q6": {
+                "RX": [
+                    [
+                        "q6/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 50.0,
+                            "amplitude": 0.9967540406925618,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -0.3324324324324488
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX90": [
+                    [
+                        "q6/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 25.0,
+                            "amplitude": 0.9970532328285154,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -0.4252160409281859
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX12": null,
+                "MZ": [
+                    [
+                        "q6/acquisition",
+                        {
+                            "kind": "readout",
+                            "acquisition": {
+                                "kind": "acquisition",
+                                "duration": 1000.0
+                            },
+                            "probe": {
+                                "kind": "pulse",
+                                "duration": 1000.0,
+                                "amplitude": 0.5,
+                                "envelope": {
+                                    "kind": "rectangular"
+                                },
+                                "relative_phase": 0.0,
+                                "chirp": null
+                            },
+                            "time_of_flight": 0.0
+                        }
+                    ]
+                ],
+                "CP": null
+            },
+            "q7": {
+                "RX": [
+                    [
+                        "q7/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 40.0,
+                            "amplitude": 0.5340578557293071,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": 0.618918918918899
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX90": [
+                    [
+                        "q7/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 20.0,
+                            "amplitude": 0.5353188401676497,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": 0.5992968972045365
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX12": null,
+                "MZ": [
+                    [
+                        "q7/acquisition",
+                        {
+                            "kind": "readout",
+                            "acquisition": {
+                                "kind": "acquisition",
+                                "duration": 1000.0
+                            },
+                            "probe": {
+                                "kind": "pulse",
+                                "duration": 1000.0,
+                                "amplitude": 0.5,
+                                "envelope": {
+                                    "kind": "rectangular"
+                                },
+                                "relative_phase": 0.0,
+                                "chirp": null
+                            },
+                            "time_of_flight": 0.0
+                        }
+                    ]
+                ],
+                "CP": null
+            },
+            "q9": {
+                "RX": [
+                    [
+                        "q9/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 40.0,
+                            "amplitude": 0.2118397540161702,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -0.41171171171172816
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX90": [
+                    [
+                        "q9/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 20.0,
+                            "amplitude": 0.2118397540161702,
+                            "envelope": {
+                                "kind": "drag",
+                                "rel_sigma": 0.25,
+                                "beta": -0.3955276942829022
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX12": null,
+                "MZ": [
+                    [
+                        "q9/acquisition",
+                        {
+                            "kind": "readout",
+                            "acquisition": {
+                                "kind": "acquisition",
+                                "duration": 1000.0
+                            },
+                            "probe": {
+                                "kind": "pulse",
+                                "duration": 1000.0,
+                                "amplitude": 0.5,
+                                "envelope": {
+                                    "kind": "rectangular"
+                                },
+                                "relative_phase": 0.0,
+                                "chirp": null
+                            },
+                            "time_of_flight": 0.0
+                        }
+                    ]
+                ],
+                "CP": null
+            },
+            "q10": {
+                "RX": [
+                    [
+                        "q10/drive",
+                        {
+                            "kind": "pulse",
+                            "duration": 38.8785623759034,
+                            "amplitude": 0.9,
+                            "envelope": {
+                                "kind": "gaussian",
+                                "rel_sigma": 0.25
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ]
+                ],
+                "RX90": null,
+                "RX12": null,
+                "MZ": [
+                    [
+                        "q10/acquisition",
+                        {
+                            "kind": "readout",
+                            "acquisition": {
+                                "kind": "acquisition",
+                                "duration": 1000.0
+                            },
+                            "probe": {
+                                "kind": "pulse",
+                                "duration": 1000.0,
+                                "amplitude": 0.5,
+                                "envelope": {
+                                    "kind": "rectangular"
+                                },
+                                "relative_phase": 0.0,
+                                "chirp": null
+                            },
+                            "time_of_flight": 0.0
+                        }
+                    ]
+                ],
+                "CP": null
+            }
+        },
+        "coupler": {},
+        "two_qubit": {}
+    }
+}

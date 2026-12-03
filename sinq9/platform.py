@@ -56,6 +56,11 @@ QRC = {
     }
 }
 
+channel_delays = {
+    "q2/flux": -3,
+    #"coupler_tc1_2/flux": 0
+}
+
 """Flux lines of the QCM modules, from the Garnet wiring table.
 
 Elements named ``tc{a}_{b}`` are tunable couplers (``TC a-b``), the others are qubits.
@@ -101,6 +106,7 @@ def create() -> Hardware:
         name="cluster0",
         address=os.environ.get("QRC_CLUSTER_IP", DEFAULT_ADDRESS),
         channels=channels,
+        channel_delays=channel_delays
     )
     return Hardware(
         instruments={"cluster0": controller}, qubits=qubits, couplers=couplers

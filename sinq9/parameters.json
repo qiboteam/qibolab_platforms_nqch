@@ -6,7 +6,7 @@
     "configs": {
         "q2/drive": {
             "kind": "iq",
-            "frequency": 4610229912.0,
+            "frequency": 4610251399.0,
             "scale_q": 1.0,
             "phase_q": 0.0
         },
@@ -20,8 +20,8 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.03880376885841265,
-            "iq_angle": -3.1273355272129844,
+            "threshold": -0.07010549369560137,
+            "iq_angle": 3.06513771951192,
             "kernel": null,
             "attenuation": 0.0
         },
@@ -43,7 +43,23 @@
         "q2/flux": {
             "kind": "dc",
             "offset": 0.0,
-            "filters": []
+            "filters": [
+                {
+                    "kind": "fir",
+                    "coefficients": [
+                        1.1352152294729514,
+                        -0.03312992988293811,
+                        -0.02958021923560875,
+                        -0.028287204442371813,
+                        -0.032470549190506855,
+                        -0.014083678975540269,
+                        0.013057098116312622,
+                        0.0016471591248461322,
+                        0.011699503587375957,
+                        -0.02406740857452148
+                    ]
+                }
+            ]
         },
         "q4/flux": {
             "kind": "dc",
@@ -67,7 +83,7 @@
         },
         "coupler_tc10_15/flux": {
             "kind": "dc",
-            "offset": -0.14,
+            "offset": -0.125,
             "filters": []
         },
         "coupler_tc1_2/flux": {
@@ -147,13 +163,13 @@
         },
         "q1/drive": {
             "kind": "iq",
-            "frequency": 4313748357.0,
+            "frequency": 4313862435.0,
             "scale_q": 1.0,
             "phase_q": 0.0
         },
         "q1/probe": {
             "kind": "iq",
-            "frequency": 4963195217.480933,
+            "frequency": 4964710368.996085,
             "scale_q": 1.0,
             "phase_q": 0.0
         },
@@ -161,14 +177,14 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.0025460461263336616,
-            "iq_angle": 0.5804151481226459,
+            "threshold": -0.022559632971137767,
+            "iq_angle": -1.969862125328893,
             "kernel": null,
             "attenuation": 0.0
         },
         "q3/drive": {
             "kind": "iq",
-            "frequency": 4329121563.0,
+            "frequency": 4328702668.0,
             "scale_q": 1.0,
             "phase_q": 0.0
         },
@@ -182,8 +198,8 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.013491407076694486,
-            "iq_angle": 0.6657397648217983,
+            "threshold": -0.017071593843129642,
+            "iq_angle": 0.7629060773034266,
             "kernel": null,
             "attenuation": 0.0
         },
@@ -203,14 +219,14 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.017413056506126744,
-            "iq_angle": -0.4720821141503655,
+            "threshold": -0.02793238882225148,
+            "iq_angle": -0.4754950912879969,
             "kernel": null,
             "attenuation": 0.0
         },
         "q5/drive": {
             "kind": "iq",
-            "frequency": 4333912326.0,
+            "frequency": 4333721600.0,
             "scale_q": 1.0,
             "phase_q": 0.0
         },
@@ -224,14 +240,14 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": 0.024514374401456762,
-            "iq_angle": -1.052915201445215,
+            "threshold": 0.03438842933086099,
+            "iq_angle": -1.0522401966544368,
             "kernel": null,
             "attenuation": 0.0
         },
         "q6/drive": {
             "kind": "iq",
-            "frequency": 4638060340.0,
+            "frequency": 4637732640.0,
             "scale_q": 1.0,
             "phase_q": 0.0
         },
@@ -245,8 +261,8 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.014993096714419377,
-            "iq_angle": -0.29191942189469605,
+            "threshold": -0.037791902382065375,
+            "iq_angle": -0.31846895131648884,
             "kernel": null,
             "attenuation": 0.0
         },
@@ -266,14 +282,14 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.06023957680135896,
-            "iq_angle": 1.028425169940488,
+            "threshold": -0.16388793524466158,
+            "iq_angle": 1.0398364765829597,
             "kernel": null,
             "attenuation": 0.0
         },
         "q9/drive": {
             "kind": "iq",
-            "frequency": 4292729656.0,
+            "frequency": 4292509008.0,
             "scale_q": 1.0,
             "phase_q": 0.0
         },
@@ -287,14 +303,14 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": 0.0003174332398813542,
-            "iq_angle": -1.5502083357333643,
+            "threshold": -0.002650753859548967,
+            "iq_angle": -1.5529067480171512,
             "kernel": null,
             "attenuation": 0.0
         },
         "q10/drive": {
             "kind": "iq",
-            "frequency": 4595182572.0,
+            "frequency": 4593025763.0,
             "scale_q": 1.0,
             "phase_q": 0.0
         },
@@ -363,11 +379,11 @@
                         {
                             "kind": "pulse",
                             "duration": 50.0,
-                            "amplitude": 0.90800084837493,
+                            "amplitude": 0.9048414515079644,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": 0.28198198198196334
+                                "beta": 0.22252252252250404
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -380,11 +396,11 @@
                         {
                             "kind": "pulse",
                             "duration": 25.0,
-                            "amplitude": 0.9095259473744979,
+                            "amplitude": 0.9035147684410938,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": 0.26939222118116163
+                                "beta": 0.21079739025816976
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -424,11 +440,11 @@
                         {
                             "kind": "pulse",
                             "duration": 40.0,
-                            "amplitude": 0.8781478033283159,
+                            "amplitude": 0.8734516638044414,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -1.3135135135135267
+                                "beta": -1.3036036036036167
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -441,11 +457,11 @@
                         {
                             "kind": "pulse",
                             "duration": 20.0,
-                            "amplitude": 0.8784706168258269,
+                            "amplitude": 0.8716209171382847,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -1.265126762973727
+                                "beta": -1.2529353346571703
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -485,11 +501,11 @@
                         {
                             "kind": "pulse",
                             "duration": 40.0,
-                            "amplitude": 0.2723115235366217,
+                            "amplitude": 0.26992658005583564,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -0.9567567567567714
+                                "beta": -1.06576576576578
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -502,11 +518,11 @@
                         {
                             "kind": "pulse",
                             "duration": 20.0,
-                            "amplitude": 0.2723115235366217,
+                            "amplitude": 0.26992658005583564,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -0.9145931520528159
+                                "beta": -0.9910753011300191
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -606,12 +622,12 @@
                         "q5/drive",
                         {
                             "kind": "pulse",
-                            "duration": 80.0,
-                            "amplitude": 0.9622065093854448,
+                            "duration": 90.0,
+                            "amplitude": 0.9007726514216229,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -1.2540540540540674
+                                "beta": -1.1648648648648785
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -623,12 +639,12 @@
                         "q5/drive",
                         {
                             "kind": "pulse",
-                            "duration": 40.0,
-                            "amplitude": 0.9610350716255388,
+                            "duration": 45.0,
+                            "amplitude": 0.8971531509536587,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -0.9589524108457648
+                                "beta": -0.8378579932261037
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -668,11 +684,11 @@
                         {
                             "kind": "pulse",
                             "duration": 50.0,
-                            "amplitude": 0.9967540406925618,
+                            "amplitude": 0.9890892429841356,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -0.1540540540540709
+                                "beta": 0.16306306306304474
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -685,11 +701,11 @@
                         {
                             "kind": "pulse",
                             "duration": 25.0,
-                            "amplitude": 0.9975671965258757,
+                            "amplitude": 0.987170188217994,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -0.1778626511762998
+                                "beta": -0.04351152132947913
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -790,11 +806,11 @@
                         {
                             "kind": "pulse",
                             "duration": 40.0,
-                            "amplitude": 0.2118397540161702,
+                            "amplitude": 0.21052980214774186,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -0.6000000000000156
+                                "beta": -0.6297297297297453
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -807,11 +823,11 @@
                         {
                             "kind": "pulse",
                             "duration": 20.0,
-                            "amplitude": 0.2118397540161702,
+                            "amplitude": 0.21069353452431647,
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -0.6070846582673259
+                                "beta": -0.6234169130331556
                             },
                             "relative_phase": 0.0,
                             "chirp": null
@@ -855,7 +871,7 @@
                             "envelope": {
                                 "kind": "drag",
                                 "rel_sigma": 0.25,
-                                "beta": -5.911019287331373
+                                "beta": 0.0
                             },
                             "relative_phase": 0.0,
                             "chirp": null

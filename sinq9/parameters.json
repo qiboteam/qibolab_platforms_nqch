@@ -20,8 +20,8 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.06759721499864015,
-            "iq_angle": 3.103977153997596,
+            "threshold": -0.05607951524137486,
+            "iq_angle": 2.2690664068111994,
             "kernel": null,
             "attenuation": 0.0
         },
@@ -277,8 +277,8 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.01801032411881813,
-            "iq_angle": -1.9700625701106962,
+            "threshold": -0.00815681503871356,
+            "iq_angle": -2.7186813314313967,
             "kernel": null,
             "attenuation": 0.0
         },
@@ -340,8 +340,8 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": 0.037048497861305006,
-            "iq_angle": -1.0375632378688622,
+            "threshold": 0.03420272729515456,
+            "iq_angle": -1.928722559987905,
             "kernel": null,
             "attenuation": 0.0
         },
@@ -361,8 +361,8 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.07006606131925922,
-            "iq_angle": 0.1851831900059129,
+            "threshold": -0.046811623480968144,
+            "iq_angle": -1.0942640498519578,
             "kernel": null,
             "attenuation": 0.0
         },
@@ -382,8 +382,8 @@
             "kind": "acquisition",
             "delay": 324.0,
             "smearing": 0.0,
-            "threshold": -0.1530962665786474,
-            "iq_angle": 1.0583841359999462,
+            "threshold": -0.11786051489479535,
+            "iq_angle": 0.052738199081065654,
             "kernel": null,
             "attenuation": 0.0
         },
@@ -1381,7 +1381,7 @@
                         {
                             "kind": "pulse",
                             "duration": 40.0,
-                            "amplitude": 0.1892999999999979,
+                            "amplitude": 0.192999999999998,
                             "envelope": {
                                 "kind": "rectangular"
                             },
@@ -1394,7 +1394,7 @@
                         {
                             "kind": "pulse",
                             "duration": 40.0,
-                            "amplitude": 0.051900000000000196,
+                            "amplitude": 0.052900000000000225,
                             "envelope": {
                                 "kind": "rectangular"
                             },
@@ -1406,14 +1406,14 @@
                         "q5/drive",
                         {
                             "kind": "virtualz",
-                            "phase": 2.3
+                            "phase": 3.202239640450807
                         }
                     ],
                     [
                         "q4/drive",
                         {
                             "kind": "virtualz",
-                            "phase": 5.53
+                            "phase": 3.829057441901301
                         }
                     ],
                     [
@@ -1439,6 +1439,182 @@
                     ],
                     [
                         "coupler_tc4_5/flux",
+                        {
+                            "kind": "delay",
+                            "duration": 10.0
+                        }
+                    ]
+                ],
+                "CNOT": null,
+                "iSWAP": null
+            },
+            "q5-q6": {
+                "CZ": [
+                    [
+                        "q6/flux",
+                        {
+                            "kind": "delay",
+                            "duration": 10.0
+                        }
+                    ],
+                    [
+                        "coupler_tc5_6/flux",
+                        {
+                            "kind": "delay",
+                            "duration": 10.0
+                        }
+                    ],
+                    [
+                        "q6/flux",
+                        {
+                            "kind": "pulse",
+                            "duration": 40.0,
+                            "amplitude": 0.2600999999999978,
+                            "envelope": {
+                                "kind": "rectangular"
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ],
+                    [
+                        "coupler_tc5_6/flux",
+                        {
+                            "kind": "pulse",
+                            "duration": 40.0,
+                            "amplitude": 0.04620000000000026,
+                            "envelope": {
+                                "kind": "rectangular"
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ],
+                    [
+                        "q5/drive",
+                        {
+                            "kind": "virtualz",
+                            "phase": 3.547191276692472
+                        }
+                    ],
+                    [
+                        "q6/drive",
+                        {
+                            "kind": "virtualz",
+                            "phase": 3.8096809224908483
+                        }
+                    ],
+                    [
+                        "q5/drive",
+                        {
+                            "kind": "delay",
+                            "duration": 60.0
+                        }
+                    ],
+                    [
+                        "q6/drive",
+                        {
+                            "kind": "delay",
+                            "duration": 60.0
+                        }
+                    ],
+                    [
+                        "q6/flux",
+                        {
+                            "kind": "delay",
+                            "duration": 10.0
+                        }
+                    ],
+                    [
+                        "coupler_tc5_6/flux",
+                        {
+                            "kind": "delay",
+                            "duration": 10.0
+                        }
+                    ]
+                ],
+                "CNOT": null,
+                "iSWAP": null
+            },
+            "q6-q7": {
+                "CZ": [
+                    [
+                        "q6/flux",
+                        {
+                            "kind": "delay",
+                            "duration": 10.0
+                        }
+                    ],
+                    [
+                        "coupler_tc6_7/flux",
+                        {
+                            "kind": "delay",
+                            "duration": 10.0
+                        }
+                    ],
+                    [
+                        "q6/flux",
+                        {
+                            "kind": "pulse",
+                            "duration": 40.0,
+                            "amplitude": 0.209,
+                            "envelope": {
+                                "kind": "rectangular"
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ],
+                    [
+                        "coupler_tc6_7/flux",
+                        {
+                            "kind": "pulse",
+                            "duration": 40.0,
+                            "amplitude": 0.05170000000000022,
+                            "envelope": {
+                                "kind": "rectangular"
+                            },
+                            "relative_phase": 0.0,
+                            "chirp": null
+                        }
+                    ],
+                    [
+                        "q7/drive",
+                        {
+                            "kind": "virtualz",
+                            "phase": 2.6118456949105866
+                        }
+                    ],
+                    [
+                        "q6/drive",
+                        {
+                            "kind": "virtualz",
+                            "phase": 4.08908655142
+                        }
+                    ],
+                    [
+                        "q7/drive",
+                        {
+                            "kind": "delay",
+                            "duration": 60.0
+                        }
+                    ],
+                    [
+                        "q6/drive",
+                        {
+                            "kind": "delay",
+                            "duration": 60.0
+                        }
+                    ],
+                    [
+                        "q6/flux",
+                        {
+                            "kind": "delay",
+                            "duration": 10.0
+                        }
+                    ],
+                    [
+                        "coupler_tc6_7/flux",
                         {
                             "kind": "delay",
                             "duration": 10.0
